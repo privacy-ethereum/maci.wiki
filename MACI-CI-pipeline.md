@@ -16,8 +16,8 @@ The following packages will be tested when CI triggered:
 It's a tests from a user's perspective processed on a single machine. Contracts are deployed to Local EVM instance.
 
 1. Generate zkeys(`ProcessMessages`, `TallyVotes`) with default [parameters](https://github.com/appliedzkp/maci/blob/v1/cli/zkeys.config.yml)  using `powersOfTau28_hez_final_20.ptau`.
-2. Run all the bespoke tests(`test*.sh`) under [`cli/`](https://github.com/appliedzkp/maci/tree/v1/cli) directory. Except `testKeyChange.sh` which fails at the moment (see https://github.com/appliedzkp/maci/issues/400).
-3. Run tests under [`integrationTests`](https://github.com/appliedzkp/maci/tree/v1/integrationTests) directory.
+2. Run all the bespoke tests(`test*.sh`) under [cli](https://github.com/appliedzkp/maci/tree/v1/cli) directory. Except `testKeyChange.sh` which fails at the moment (see https://github.com/appliedzkp/maci/issues/400).
+3. Run tests under [integrationTests](https://github.com/appliedzkp/maci/tree/v1/integrationTests) directory.
 
 #### Nightly test
 
