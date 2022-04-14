@@ -1,5 +1,9 @@
 When pull reqeust opened to the `v1` branch or code is pushed to the `v1` branch, it triggers CI server(GitHub Actions) to run tests for package-level and end-to-end.
 
+
+<img width="664" alt="MACI-CI-flow" src="https://user-images.githubusercontent.com/1610146/163333260-9848437f-fd7b-4191-aaa8-c79bbfbe92f5.png">
+
+
 ### Package-level test
 
 The following packages will be tested when CI triggered:
