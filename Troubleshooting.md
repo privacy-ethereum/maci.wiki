@@ -35,7 +35,7 @@ Error: Error executing ./zkeys/ProcessMessages_10-2-1-2_test /tmp/tmp-9904-zG0k8
     at fulfilled (/home/ubuntu/maci/cli/build/genProofs.js:5:58)
 ```
 
-You can generate missing `.dat` files by following command:
+You can generate missing `.dat` files by the following command:
 ```
 cd cli/
 npx zkey-manager compile -c zkeys.config.yml
