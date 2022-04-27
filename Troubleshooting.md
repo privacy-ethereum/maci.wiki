@@ -1,4 +1,4 @@
-## `genProofs` command of the cli failure
+## cli: `genProofs` command failure
 
 ### Case: missing `.dat` files
 
