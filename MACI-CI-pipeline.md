@@ -23,10 +23,6 @@ It's a tests from a user's perspective processed on a single machine. Contracts 
 2. Run all the bespoke tests(`test*.sh`) under [cli](https://github.com/appliedzkp/maci/tree/v1/cli) directory. Except `testKeyChange.sh` which fails at the moment (see https://github.com/appliedzkp/maci/issues/400). 
 3. Run tests under [integrationTests](https://github.com/appliedzkp/maci/tree/v1/integrationTests) directory.
 
-### Nightly test
-
-End-to-end test will be performed daily on UTC 0 to uncover any integration issues early.
-
 ### Test scenarios
 
 #### Bespoke Tests
