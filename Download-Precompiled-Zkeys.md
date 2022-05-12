@@ -78,7 +78,9 @@ Following size of zkeys are available to download:
 | State leaf batch depth | 3 | Allows 125 user's votes to be processed per batch. | 
 | Message batch tree depth | 4 |  Allows 625 messages to be processed per batch. |
 
-### contents of `*.tar.gz`
+---
+
+## contents of `*.tar.gz`
 
 It contains compiled result of the circuit:
 ```
