@@ -1,4 +1,4 @@
-Following size of zkeys are available to download:
+Following size of compiled circuit and zkeys are available to download:
 * Small (`10-2-1-2`)
 * Medium (`7-7-3-3`)
 * Prod (`7-9-3-4`)
