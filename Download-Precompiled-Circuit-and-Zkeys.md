@@ -33,9 +33,9 @@ Following size of compiled circuit and zkeys are available to download:
 
 ## Medium size
 
-* [zkeys_7-7-3-3_glibc-211.tar.gz](https://maci-devops-zkeys.s3.ap-northeast-2.amazonaws.com/zkeys_7-7-3-3_glibc-211.tar.gz) (799 MB)
-* [ProcessMessages_7-7-3-3_test.0.zkey](https://maci-devops-zkeys.s3.ap-northeast-2.amazonaws.com/ProcessMessages_7-7-3-3_test.0.zkey) (2.1 GB)
-* [TallyVotes_7-3-3_test.0.zkey](https://maci-devops-zkeys.s3.ap-northeast-2.amazonaws.com/TallyVotes_7-3-3_test.0.zkey) (883 MB)
+* [zkeys_7-7-3-3_glibc-211.tar.gz](https://maci-devops-zkeys.s3.ap-northeast-2.amazonaws.com/zkeys_7-7-3-3_glibc-211.tar.gz) (733 MB)
+* [ProcessMessages_7-7-3-3_test.0.zkey](https://maci-devops-zkeys.s3.ap-northeast-2.amazonaws.com/ProcessMessages_7-7-3-3_test.0.zkey) (2.0 GB)
+* [TallyVotes_7-3-3_test.0.zkey](https://maci-devops-zkeys.s3.ap-northeast-2.amazonaws.com/TallyVotes_7-3-3_test.0.zkey) (884 MB)
 
 ### Message processing
 
