@@ -154,7 +154,7 @@ zkeys/TallyVotes_7-3-4_test
 * [ProcessMessages_7-7-3-3_test.0.zkey](#ProcessMessages_7-7-3-3_test.0.zkey)
 * [TallyVotes_7-3-3_test.0.zkey](#TallyVotes_7-3-3_test.0.zkey)
 * [ProcessMessages_7-9-3-4_test.0.zkey](#ProcessMessages_7-9-3-4_test.0.zkey)
-* [TallyVotes_7-3-3_test.0.zkey](TallyVotes_7-3-3_test.0.zkey)
+* [TallyVotes_7-3-3_test.0.zkey](#TallyVotes_7-3-3_test.0.zkey)
 
 
 ### ProcessMessages_7-7-3-3_test.0.zkey
