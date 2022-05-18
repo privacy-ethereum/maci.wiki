@@ -11,7 +11,9 @@ Following size of compiled circuit and zkeys are available to download:
 
 * [zkeys_10-2-1-2_glibc-211.tar.gz](https://maci-devops-zkeys.s3.ap-northeast-2.amazonaws.com/zkeys_10-2-1-2_glibc-211.tar.gz) (48 MB)
 * [ProcessMessages_10-2-1-2_test.0.zkey](https://maci-devops-zkeys.s3.ap-northeast-2.amazonaws.com/ProcessMessages_10-2-1-2_test.0.zkey) (177 MB)
+  * generated using `powersOfTau28_hez_final_20.ptau`
 * [TallyVotes_10-1-2_test.0.zkey](https://maci-devops-zkeys.s3.ap-northeast-2.amazonaws.com/TallyVotes_10-1-2_test.0.zkey) (70 MB)
+  * generated using `powersOfTau28_hez_final_20.ptau`
 
 ### Message processing
 
@@ -35,7 +37,9 @@ Following size of compiled circuit and zkeys are available to download:
 
 * [zkeys_7-7-3-3_glibc-211.tar.gz](https://maci-devops-zkeys.s3.ap-northeast-2.amazonaws.com/zkeys_7-7-3-3_glibc-211.tar.gz) (733 MB)
 * [ProcessMessages_7-7-3-3_test.0.zkey](https://maci-devops-zkeys.s3.ap-northeast-2.amazonaws.com/ProcessMessages_7-7-3-3_test.0.zkey) (2.0 GB)
+  * generated using `powersOfTau28_hez_final_22.ptau`
 * [TallyVotes_7-3-3_test.0.zkey](https://maci-devops-zkeys.s3.ap-northeast-2.amazonaws.com/TallyVotes_7-3-3_test.0.zkey) (884 MB)
+  * generated using `powersOfTau28_hez_final_21.ptau`
 
 ### Message processing
 
@@ -61,7 +65,9 @@ Following size of compiled circuit and zkeys are available to download:
 
 * [zkeys-7-9-3-4.tar.gz](https://maci-devops.s3.ap-northeast-2.amazonaws.com/zkeys_7-9-3-4_glibc-211.tar.gz) (1.8 GB)
 * [ProcessMessages_7-9-3-4_test.0.zkey](https://maci-devops-zkeys.s3.ap-northeast-2.amazonaws.com/ProcessMessages_7-9-3-4_test.0.zkey) (2.0 GB)
+  * generated using `powersOfTau28_hez_final_22.ptau`
 * [TallyVotes_7-3-4_test.0.zkey](https://maci-devops-zkeys.s3.ap-northeast-2.amazonaws.com/TallyVotes_7-3-4_test.0.zkey) (3.9 GB)
+  * generated using `powersOfTau28_hez_final_23.ptau`
 
 ### Message processing
 
@@ -137,4 +143,54 @@ zkeys/TallyVotes_7-3-4_test_cpp/fr_asm.o
 zkeys/TallyVotes_7-3-4_test.r1cs
 zkeys/TallyVotes_7-3-4_test.circom
 zkeys/TallyVotes_7-3-4_test
+```
+
+---
+
+## Contribution Hash
+
+* (TBD) ProcessMessages_10-2-1-2_test.0.zkey
+* (TBD) TallyVotes_10-1-2_test.0.zkey
+* [ProcessMessages_7-7-3-3_test.0.zkey](#ProcessMessages_7-7-3-3_test.0.zkey)
+* [TallyVotes_7-3-3_test.0.zkey](#TallyVotes_7-3-3_test.0.zkey)
+* [ProcessMessages_7-9-3-4_test.0.zkey](#ProcessMessages_7-9-3-4_test.0.zkey)
+* [TallyVotes_7-3-3_test.0.zkey](TallyVotes_7-3-3_test.0.zkey)
+
+
+### ProcessMessages_7-7-3-3_test.0.zkey
+
+```
+f9dcad38 39f2ebb2 8fb72f49 5770028f
+f649a655 d7d09a7b fc5dd5b2 fa4581ef
+99d1ad5c 00967c3d 86a5259a 3fba1997
+580973b9 e9f13fcb 18c4269f 5085ce1f
+```
+
+
+### TallyVotes_7-3-3_test.0.zkey
+
+```
+b3d65f52 087dd163 89877b6b 4acce65b
+15a8de51 526f3f0b 0120a91e 98b0a5b5
+f5030c92 2f5a0555 45436207 e6e6f49d
+d280c00e 16286cb5 805ddbdc 528f7795
+```
+
+### ProcessMessages_7-9-3-4_test.0.zkey
+
+```
+610bb7e1 d4dc2cff abfd332f 97b0de55
+cd003e17 1e68f0cb d7be0868 9c502c56
+e27742c3 300ac19b ddf25412 80413d8f
+ea4b017a 77fd0a0c be0717c5 42595ffd
+```
+
+
+### TallyVotes_7-3-3_test.0.zkey
+
+```
+f01db680 505aa3f9 309354ca a43fc999
+1dc6e590 924b885a ce87a1d6 9e38b061
+b40ed96c c0a69bb2 c9159b0c 0b35d8c7
+9ac6f711 9ffee285 c6d12af3 10ed9ca3
 ```
