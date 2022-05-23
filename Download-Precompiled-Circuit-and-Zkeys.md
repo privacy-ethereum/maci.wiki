@@ -58,10 +58,33 @@ Following size of compiled circuit and zkeys are available to download:
 | State leaf batch depth | 3 | Allows 125 user's votes to be processed per batch. | 
 | Message batch tree depth | 3 |  Allows 125 messages to be processed per batch. |
 
+## Large size
+
+* [zkeys_12-12-3-5_glibc-211.tar.gz](https://maci-devops-zkeys.s3.ap-northeast-2.amazonaws.com/zkeys_12-12-3-5_glibc-211.tar.gz) (10.6 GB)
+* [ProcessMessages_12-12-3-5_test.0.zkey](https://maci-devops-zkeys.s3.ap-northeast-2.amazonaws.com/ProcessMessages_12-12-3-5_test.0.zkey) (2.9 GB)
+  * generated using `powersOfTau28_hez_final_23.ptau`
+* [TallyVotes_12-3-5_test.0.zkey](https://maci-devops-zkeys.s3.ap-northeast-2.amazonaws.com/TallyVotes_12-3-5_test.0.zkey) (32.8 GB)
+  * generated using `powersOfTau28_hez_final_26.ptau`
+
+### Message processing
+
+| Parameter | Value | Description |
+|-----------|-------| ----------- |
+| State tree depth | 12 | Allows 78,125 signups. | 
+| Message tree depth | 12 | Allows 78,125 votes or key-change messages. | 
+| Message batch tree depth | 3 |  Allows 125 messages to be processed per batch. |
+| Vote option tree depth | 5 | Allows 125 vote options. |
+
+### Vote tallying
+
+| Parameter | Value | Description |
+|-----------|-------| ----------- |
+| State tree depth | 12 | Allows 244,140,625 signups. | 
+| State leaf batch depth | 3 | Allows 125 user's votes to be processed per batch. | 
+| Message batch tree depth | 5 |  Allows 3,125 messages to be processed per batch. |
 
 ## Prod Size
 
-`.zkey` fiile generated using `powersOfTau28_hez_final_24.ptau`.
 
 * [zkeys-7-9-3-4.tar.gz](https://maci-devops.s3.ap-northeast-2.amazonaws.com/zkeys_7-9-3-4_glibc-211.tar.gz) (1.8 GB)
 * [ProcessMessages_7-9-3-4_test.0.zkey](https://maci-devops-zkeys.s3.ap-northeast-2.amazonaws.com/ProcessMessages_7-9-3-4_test.0.zkey) (2.0 GB)
@@ -174,6 +197,24 @@ b3d65f52 087dd163 89877b6b 4acce65b
 15a8de51 526f3f0b 0120a91e 98b0a5b5
 f5030c92 2f5a0555 45436207 e6e6f49d
 d280c00e 16286cb5 805ddbdc 528f7795
+```
+
+### ProcessMessages_12-12-3-5_test.0.zkey
+
+```
+d36a6613 529d1398 9eb6ef10 4265d8a6
+9c47644c 9b401fe4 929831bd cd0e245c
+90a611fd 6e76f074 7ed50ee1 51cf516a
+6d6e7d7a 6666cd49 d48e56f8 c4f38c5e
+```
+
+### TallyVotes_12-3-5_test.0.zkey
+
+```
+5a29212c 74a0af5f 6f672519 197c6888
+1eaca481 2c2d3db4 3e8dbd3a 262187b1
+4ba05047 0dea69c2 851021fb 445cf191
+cd66986f 3beb8057 bc844ab2 a7762ae7
 ```
 
 ### ProcessMessages_7-9-3-4_test.0.zkey
