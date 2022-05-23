@@ -86,7 +86,7 @@ Following size of compiled circuit and zkeys are available to download:
 ## Prod Size
 
 
-* [zkeys-7-9-3-4.tar.gz](https://maci-devops.s3.ap-northeast-2.amazonaws.com/zkeys_7-9-3-4_glibc-211.tar.gz) (1.8 GB)
+* [zkeys-7-9-3-4.tar.gz](https://maci-devops-zkeys.s3.ap-northeast-2.amazonaws.com/zkeys_7-9-3-4_glibc-211.tar.gz) (1.7 GB)
 * [ProcessMessages_7-9-3-4_test.0.zkey](https://maci-devops-zkeys.s3.ap-northeast-2.amazonaws.com/ProcessMessages_7-9-3-4_test.0.zkey) (2.0 GB)
   * generated using `powersOfTau28_hez_final_22.ptau`
 * [TallyVotes_7-3-4_test.0.zkey](https://maci-devops-zkeys.s3.ap-northeast-2.amazonaws.com/TallyVotes_7-3-4_test.0.zkey) (3.9 GB)
