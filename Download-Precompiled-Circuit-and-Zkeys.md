@@ -176,6 +176,8 @@ zkeys/TallyVotes_7-3-4_test
 * (TBD) TallyVotes_10-1-2_test.0.zkey
 * [ProcessMessages_7-7-3-3_test.0.zkey](#ProcessMessages_7-7-3-3_test0zkey)
 * [TallyVotes_7-3-3_test.0.zkey](#TallyVotes_7-3-3_test0zkey)
+* [ProcessMessages_12-12-3-5_test.0.zkey](#ProcessMessages_12-12-3-5_test0zkey)
+* [TallyVotes_12-3-5_test.0.zkey](#TallyVotes_7-3-5_test0zkey)
 * [ProcessMessages_7-9-3-4_test.0.zkey](#ProcessMessages_7-9-3-4_test0zkey)
 * [TallyVotes_7-3-3_test.0.zkey](#TallyVotes_7-3-3_test0zkey)
 
