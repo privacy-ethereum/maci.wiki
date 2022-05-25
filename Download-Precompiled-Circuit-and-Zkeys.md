@@ -71,7 +71,7 @@ Following size of compiled circuit and zkeys are available to download:
 
 | Parameter | Value | Description |
 |-----------|-------| ----------- |
-| State tree depth | 12 | 244,140,625 signups. | 
+| State tree depth | 12 | Allows 244,140,625 signups. | 
 | Message tree depth | 12 | Allows 244,140,625 votes or key-change messages. | 
 | Message batch tree depth | 3 |  Allows 125 messages to be processed per batch. |
 | Vote option tree depth | 5 | Allows 625 vote options. |
