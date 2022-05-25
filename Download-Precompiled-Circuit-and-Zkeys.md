@@ -4,7 +4,7 @@ Following size of compiled circuit and zkeys are available to download:
 * [Large](#large-size) (`12-12-3-5`)
 * [Prod](#prod-size) (`7-9-3-4`)
 
-## Dependency
+### Dependency
 
 * glibc 2.11 (Default of Ubuntu 20.04 LTS)
 
