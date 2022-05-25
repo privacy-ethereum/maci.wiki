@@ -1,7 +1,7 @@
 Following size of compiled circuit and zkeys are available to download:
-* [Small](#small_size) (`10-2-1-2`)
-* Medium (`7-7-3-3`)
-* Large (`12-12-3-5`)
+* [Small](#small-size) (`10-2-1-2`)
+* [Medium](#medium-size) (`7-7-3-3`)
+* [Large](#large-size) (`12-12-3-5`)
 * [Prod](#prod-size) (`7-9-3-4`)
 
 ## Dependency
