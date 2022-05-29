@@ -10,6 +10,15 @@ MACI has a few hard-coded value associated with [`stateTreeDepth`](https://priva
 
 Ballot tree depth has to be modified from 10 to the new value. It is first argument of the `IncrementalQuinTree`'s constructor.
 
+
+### Generate an artifacts
+
+Run following commands under `cli/` path:
+```
+npm run build
+npm run compileSol
+```
+
 ## Modify Core sub-package
 
 ### Modify [MaciState.ts](https://github.com/privacy-scaling-explorations/maci//blob/8776eb74a560753edc31d2d71297088968203bbd/core/ts/MaciState.ts) file
