@@ -31,8 +31,8 @@ It's a tests from a user's perspective processed on a single machine. Contracts 
 * 4 signups, 6 messages
 * 5 signups, 1 message
 * 8 signups, 10 messages
-* 8 signups, 10 messages
-* 8 signups, 10 messages
+* 4 signups, 4 messages
+* 5 signups, 5 messages
 * test if keys are set correctly given a set of files
 * test if key change works
 * multiple batch: Sign up 6 times, Publish 6 times
