@@ -17,7 +17,7 @@ The following packages will be tested when CI triggered:
 
 ## End-to-end test
 
-It's a tests from a user's perspective processed on a single machine. Contracts are deployed to Local EVM instance.
+It's a tests from a user's perspective processed on a single machine. Contracts will be deployed to the local EVM instance.
 
 1. Compile circuits and generate a `.zkey` files, `ProcessMessages`, `TallyVotes` and `SubsidyPerBatch`, with a testing [parameters](https://github.com/appliedzkp/maci/blob/v1/cli/zkeys.config.yml).
 2. Run all the bespoke tests under [cli](https://github.com/appliedzkp/maci/tree/v1/cli/tests) package.
