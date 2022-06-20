@@ -19,21 +19,22 @@ The following packages will be tested when CI triggered:
 
 It's a tests from a user's perspective processed on a single machine. Contracts are deployed to Local EVM instance.
 
-1. Generate zkeys(`ProcessMessages`, `TallyVotes`) with default [parameters](https://github.com/appliedzkp/maci/blob/v1/cli/zkeys.config.yml)  using `powersOfTau28_hez_final_20.ptau`.
-2. Run all the bespoke tests(`test*.sh`) under [cli](https://github.com/appliedzkp/maci/tree/v1/cli) directory. Except `testKeyChange.sh` which fails at the moment (see https://github.com/appliedzkp/maci/issues/400). 
+1. Compile circuits and generate a `.zkey` files, `ProcessMessages`, `TallyVotes` and `SubsidyPerBatch`, with a testing [parameters](https://github.com/appliedzkp/maci/blob/v1/cli/zkeys.config.yml).
+2. Run all the bespoke tests under [cli](https://github.com/appliedzkp/maci/tree/v1/cli/tests) package.
 3. Run tests under [integrationTests](https://github.com/appliedzkp/maci/tree/v1/integrationTests) directory.
 
 ### Test scenarios
 
 #### Bespoke Tests
 
-* one signup and one valid message
+* 1 signup, 1 message
 * 4 signups, 6 messages
 * 5 signups, 1 message
 * 8 signups, 10 messages
 * 8 signups, 10 messages
 * 8 signups, 10 messages
 * test if keys are set correctly given a set of files
+* test if key change works
 * multiple batch: Sign up 6 times, Publish 6 times
 * 1 signup and 1 valid message for multiple polls
 * 7 signups and 1 message, another polls and 6 messages
