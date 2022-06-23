@@ -39,6 +39,8 @@ It's a tests from a user's perspective processed on a single machine. Contracts 
 * 1 signup and 1 valid message for multiple polls
 * 7 signups and 1 message, another polls and 6 messages
 
+TODO: how to add bespoke tests
+
 #### Integration Tests
 
 See: https://github.com/appliedzkp/maci/blob/v1/integrationTests/ts/__tests__/suites.json
