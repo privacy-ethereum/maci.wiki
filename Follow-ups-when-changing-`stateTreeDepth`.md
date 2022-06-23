@@ -1,4 +1,4 @@
-MACI has a few hard-coded value associated with [`stateTreeDepth`](https://privacy-scaling-explorations.github.io/maci/circuits.html#message-processing); it assumes 'stateTreeDepth' would be 10. But when it comes to 'stateTreeDepth' is other than 10, its hard-coded value has to be consistent with `stateTreeDepth` respectively.
+MACI has a few hard-coded value associated with [`stateTreeDepth`](https://privacy-scaling-explorations.github.io/maci/circuits.html#message-processing); it assumes `stateTreeDepth` would be 10. But when it comes to `stateTreeDepth` is other than 10, its hard-coded value has to be consistent with `stateTreeDepth` respectively.
 
 ## Modify Contracts sub-package
 
