@@ -1,3 +1,5 @@
+NOTE: Please be ensure that files provided from this page are for `v1`(`04f3597d998bd6da939ada8a895612a437d1e66a`). Commit `8ef789349369153cdee74bbb0678e63b150ef346` is not compatible with this files.
+
 Following size of compiled circuit and zkeys are available to download:
 * [Small](#small-size) (`10-2-1-2`)
 * [Medium](#medium-size) (`7-7-3-3`)
