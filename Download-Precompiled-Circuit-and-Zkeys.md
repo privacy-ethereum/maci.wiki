@@ -1,4 +1,4 @@
-NOTE: Please be ensure that files provided from this page are for `v1.0.x`, latest version of MACI(v1.1.0) is not compatible with this files.
+NOTE: Please be ensure that files provided from this page are for `v1.0.x`, latest version of MACI(`v1.1.0`) is not compatible with this files.
 
 Following size of compiled circuit and zkeys are available to download:
 * [Small](#small-size) (`10-2-1-2`)
