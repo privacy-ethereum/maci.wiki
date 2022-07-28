@@ -4,7 +4,6 @@ Following size of compiled circuit and zkeys are available to download:
 * [Small](#small-size) (`10-2-1-2`)
 * [Medium](#medium-size) (`7-7-3-3`)
 * [Large](#large-size) (`12-12-3-5`)
-  * Warning: TallyVotes of this large params couldn't generate a proof at the moment
 * [Prod](#prod-size) (`7-9-3-4`)
 
 ### Dependency
@@ -67,7 +66,7 @@ Following size of compiled circuit and zkeys are available to download:
 * [zkeys_12-12-3-5_glibc-211.tar.gz](https://maci-devops-zkeys.s3.ap-northeast-2.amazonaws.com/zkeys_12-12-3-5_glibc-211.tar.gz) (10.6 GB)
 * [ProcessMessages_12-12-3-5_test.0.zkey](https://maci-devops-zkeys.s3.ap-northeast-2.amazonaws.com/ProcessMessages_12-12-3-5_test.0.zkey) (2.9 GB)
   * generated using `powersOfTau28_hez_final_23.ptau`
-* [TallyVotes_12-3-5_test.0.zkey](https://maci-devops-zkeys.s3.ap-northeast-2.amazonaws.com/TallyVotes_12-3-5_test.0.zkey) (32.8 GB)
+* [TallyVotes_12-3-5_test.0.zkey](https://maci-develop-fra.s3.eu-central-1.amazonaws.com/TallyVotes_12-3-5_test.0.zkey) (41.7 GB)
   * generated using `powersOfTau28_hez_final_26.ptau`
 
 ### Message processing
