@@ -3,11 +3,7 @@
 When pull request opened to the `v1` branch or code is pushed to the `v1` branch, it triggers CI server(GitHub Actions) to run tests for package-level and end-to-end.
 
 
-<img width="720" alt="MACI-CI-flow" src="https://user-images.githubusercontent.com/1610146/183140477-0d30da4c-3256-4daf-a60d-8601c1838b93.png">
-
-
-
-
+<img width="720" alt="MACI-CI-flow" src="https://user-images.githubusercontent.com/1610146/183157057-d1029a89-5fa3-4be0-9002-3043a8ee09f5.png">
 
 ## Package-level test
 
