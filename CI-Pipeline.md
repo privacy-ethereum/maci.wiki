@@ -7,7 +7,7 @@ CI pipeline is an automated workflow to ensure that software is always in a work
 
 ### Commit to Main Branch
 
-Each commit(i.e. a merged PR) to main branch trigger the pipeline. It creates packages that can be deployed to any environment. Packages are uploaded to an artifact repository(e.g. npm). 
+Each commit(i.e. a merged PR) to main branch trigger the pipeline. It creates packages that can be deployed to any environment. Packages are uploaded to an artifact repository (e.g. npm). 
 
 ![cicd-maci drawio-12](https://user-images.githubusercontent.com/1610146/183404579-8bcb76fe-34b6-4748-a5ae-e2e4b010bd86.png)
 
