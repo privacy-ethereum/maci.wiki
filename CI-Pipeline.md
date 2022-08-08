@@ -5,6 +5,12 @@ CI pipeline is an automated workflow to ensure that software is always in a work
 
 ## Pipeline Triggers
 
+### Commit to Main Branch
+
+Each commit(i.e. a merged PR) to main branch trigger the pipeline. It creates packages that can be deployed to any environment. Packages are uploaded to an artifact repository(e.g. npm). 
+
+![cicd-maci drawio-12](https://user-images.githubusercontent.com/1610146/183404579-8bcb76fe-34b6-4748-a5ae-e2e4b010bd86.png)
+
 ### Pull Request(PR)
 
 When pull request has created (or updated), it triggers PR pipeline. It gives the reviewer confidence that the software works as expected with the introduced code change from the pull request.
@@ -16,6 +22,5 @@ When pull request has created (or updated), it triggers PR pipeline. It gives th
 
 Nightly build runs every midnight. It is to ensure that all required dependencies are present, and to show no bugs have been introduced.
 
-![cicd-maci drawio-10](https://user-images.githubusercontent.com/1610146/183391979-f919a4aa-f12c-4abc-9259-9a392e5908f4.png)
-
+![cicd-maci drawio-11](https://user-images.githubusercontent.com/1610146/183404455-cc2aaace-fe52-40f4-b5e4-3c852c5ff516.png)
 
