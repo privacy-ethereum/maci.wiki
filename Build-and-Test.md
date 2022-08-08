@@ -1,22 +1,23 @@
+MACI codebase consists of 1) [Node.js](https://nodejs.org/) packages written in [Typescript](https://www.typescriptlang.org/), 2) smart contracts written in [Solidity](https://soliditylang.org) and 3) arithmetic circuits written in [Circom](https://iden3.io/circom). 
+
+## Build and Test Flow
+
 ![maci-nightly drawio](https://user-images.githubusercontent.com/1610146/182756309-f360a7ea-6a4a-4be3-a5ef-4f1e4fbcd6f4.png)
 
-Objective: At a glance, reader could have an idea what goes during build and test 
+## Node.js Packages
 
+Followings are sub-packages of MACI:
+* [circuit](https://github.com/privacy-scaling-explorations/maci/tree/v1/circuits)
+  * Contains arithmetic circuits
+* [contracts](https://github.com/privacy-scaling-explorations/maci/tree/v1/contracts)
+  * Contains smart contracts
+* [core](https://github.com/privacy-scaling-explorations/maci/tree/v1/core)
+* [crypto](https://github.com/privacy-scaling-explorations/maci/tree/v1/crypto)
+* [domainobjs](https://github.com/privacy-scaling-explorations/maci/tree/v1/domainobjs)
+* [cli](https://github.com/privacy-scaling-explorations/maci/tree/v1/cli)
 
+We use [Lerna](https://lerna.js.org) to manage sub-packages's dependencies.
 
-
-### Tools
-
-#### Build
-
-* Compile a circuit: circom
-* Generate a .zkey file: snarkjs
-
-#### Test
-
-* Generate a proof: rapidsnark
-
----
 
 ## Package-level test
 
@@ -26,14 +27,12 @@ The following packages will be tested when CI triggered:
 * Contracts
 * Core
 * Crypto
-
-
 * Domainobjs
 
 
 ## End-to-end test
 
-It's a tests from a user's perspective processed on a single machine. Contracts will be deployed to the local EVM instance.
+It's a test from a user's perspective processed on a single machine. Each test will deploy a contract to the private Ethereum network.
 
 1. Compile circuits and generate a `.zkey` files, `ProcessMessages`, `TallyVotes` and `SubsidyPerBatch`, with a testing [parameters](https://github.com/appliedzkp/maci/blob/v1/cli/zkeys.config.yml).
 2. Run all the bespoke tests under [cli](https://github.com/appliedzkp/maci/tree/v1/cli/tests) package.
