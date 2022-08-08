@@ -9,10 +9,13 @@ CI pipeline is an automated workflow to ensure that software is always in a work
 
 When pull request has created (or updated), it triggers PR pipeline. It gives the reviewer confidence that the software works as expected with the introduced code change from the pull request.
 
-![cicd-maci drawio-5](https://user-images.githubusercontent.com/1610146/183312340-21a75cb1-dd94-4ac2-a153-1d638bdb690f.png)
+![cicd-maci drawio-9](https://user-images.githubusercontent.com/1610146/183391880-d3a20f29-2708-4d72-988d-4781c0396e48.png)
+
 
 ### Nightly
 
-![cicd-maci drawio-6](https://user-images.githubusercontent.com/1610146/183312367-b90c45a0-9221-45a5-8865-80edff381c6e.png)
+Nightly build runs every midnight. It is to ensure that all required dependencies are present, and to show no bugs have been introduced.
+
+![cicd-maci drawio-10](https://user-images.githubusercontent.com/1610146/183391979-f919a4aa-f12c-4abc-9259-9a392e5908f4.png)
 
 
