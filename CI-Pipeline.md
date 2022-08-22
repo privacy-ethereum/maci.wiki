@@ -27,3 +27,7 @@ Nightly build runs every midnight. It is to ensure that all required dependencie
 ### Tag Push
 
 When a tag has been pushed, it triggers a release pipeline. It will draft a release note with an auto-generated changelog and publish npm package(s).
+
+![cicd-maci drawio-5](https://user-images.githubusercontent.com/1610146/185958513-51dadaf1-7f72-404b-b482-149b91edcaab.png)
+
+
