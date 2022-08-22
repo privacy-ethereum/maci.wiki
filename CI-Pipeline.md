@@ -13,14 +13,17 @@ Each commit(i.e. a merged PR) to main branch trigger the pipeline. It creates pa
 
 ### Pull Request(PR)
 
-When pull request has created (or updated), it triggers PR pipeline. It gives the reviewer confidence that the software works as expected with the introduced code change from the pull request.
+When a pull request has been created (or updated), it triggers the PR pipeline. It gives the reviewer confidence that the software works as expected with the introduced code change from the pull request.
 
 ![cicd-maci drawio-9](https://user-images.githubusercontent.com/1610146/183391880-d3a20f29-2708-4d72-988d-4781c0396e48.png)
 
 
 ### Nightly
 
-Nightly build runs every midnight. It is to ensure that all required dependencies are present, and to show no bugs have been introduced.
+Nightly build runs every midnight. It is to ensure that all required dependencies are present and to show no bugs have been introduced.
 
 ![cicd-maci drawio-11](https://user-images.githubusercontent.com/1610146/183404455-cc2aaace-fe52-40f4-b5e4-3c852c5ff516.png)
 
+### Tag Push
+
+When a tag has been pushed, it triggers a release pipeline. It will draft a release note with an auto-generated changelog and publish npm package(s).
