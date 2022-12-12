@@ -13,7 +13,7 @@ In MACI, the [`stateTreeDepth`](https://privacy-scaling-explorations.github.io/m
 
 ### Generate an artifacts
 
-Run following commands under `cli/` path:
+To reflect the change of `stateTreeDepth`, navigate to the cli/ directory and then enter the commands:
 ```
 npm run build
 npm run compileSol
@@ -25,3 +25,9 @@ npm run compileSol
 
 [`STATE_TREE_DEPTH`](https://github.com/privacy-scaling-explorations/maci//blob/v1/core/ts/MaciState.ts#L46) variable has to be modified from 10 to the new value.
 
+### Build
+
+To reflect the change of `stateTreeDepth`, navigate to the cli/ directory and then enter the commands:
+```
+npm run build
+```
