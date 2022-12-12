@@ -1,4 +1,4 @@
-MACI has a few hard-coded value associated with [`stateTreeDepth`](https://privacy-scaling-explorations.github.io/maci/circuits.html#message-processing); it assumes `stateTreeDepth` would be 10. But when it comes to `stateTreeDepth` is other than 10, its hard-coded value has to be consistent with `stateTreeDepth` respectively.
+In MACI, the [`stateTreeDepth`](https://privacy-scaling-explorations.github.io/maci/circuits.html#message-processing) determines the maximum number of users who can sign up for the service. By default, MACI is set up assuming that the `stateTreeDepth` will be 10, which means that up to 9,765,625 users can sign up. However, if the user decides to configure MACI to limit the upper bound of user sign-ups to a different number, some hard-coded values associated with `stateTreeDepth` must be updated in order for MACI to function properly.
 
 ## Modify Contracts sub-package
 
