@@ -2,13 +2,13 @@ In MACI, the [`stateTreeDepth`](https://privacy-scaling-explorations.github.io/m
 
 ## Modify [maci-contracts](https://github.com/privacy-scaling-explorations/maci/tree/v1/contracts)
 
-### Modify [MACI.sol](https://github.com/privacy-scaling-explorations/maci//blob/1ffd42ab6a97172df914c2179bd14ed29bb40019/contracts/contracts/MACI.sol) file
+### Modify [MACI.sol](https://github.com/privacy-scaling-explorations/maci//blob/v1/contracts/contracts/MACI.sol) file
 
-`stateTreeDepth` variable has to be modified from 10 to the new value.
+[`stateTreeDepth`](https://github.com/privacy-scaling-explorations/maci//blob/v1/contracts/contracts/MACI.sol#L25) variable has to be modified from 10 to the new value.
 
-### Modify [genEmptyBallotRootsContract.ts](https://github.com/privacy-scaling-explorations/maci//blob/e80d9657853b026caae91245e17ea5c1e4556bd5/contracts/ts/genEmptyBallotRootsContract.ts) file
+### Modify [genEmptyBallotRootsContract.ts](https://github.com/privacy-scaling-explorations/maci//blob/v1/contracts/ts/genEmptyBallotRootsContract.ts) file
 
-Ballot tree depth has to be modified from 10 to the new value. It is first argument of the `IncrementalQuinTree`'s constructor.
+[`stateTreeDepth`](https://github.com/privacy-scaling-explorations/maci//blob/v1/contracts/ts/genEmptyBallotRootsContract.ts#L22) has to be modified from 10 to the new value.
 
 
 ### Generate an artifacts
