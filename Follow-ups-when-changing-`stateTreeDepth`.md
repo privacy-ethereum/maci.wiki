@@ -21,7 +21,7 @@ npm run compileSol
 
 ## Modify [maci-core](https://github.com/privacy-scaling-explorations/maci/tree/v1/core)
 
-### Modify [MaciState.ts](https://github.com/privacy-scaling-explorations/maci//blob/8776eb74a560753edc31d2d71297088968203bbd/core/ts/MaciState.ts) file
+### Modify [MaciState.ts](https://github.com/privacy-scaling-explorations/maci//blob/v1/core/ts/MaciState.ts) file
 
-`STATE_TREE_DEPTH` variable has to be modified from 10 to the new value.
+[`STATE_TREE_DEPTH`](https://github.com/privacy-scaling-explorations/maci//blob/v1/core/ts/MaciState.ts#L46) variable has to be modified from 10 to the new value.
 
