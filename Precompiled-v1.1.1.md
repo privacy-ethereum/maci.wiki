@@ -2,6 +2,7 @@
 
 Following size of compiled circuit and zkeys are available to download:
 * [Small](#small-size) (`10-2-1-2`)
+* [Medium](#medium-size) (`7-7-3-3`)
 
 ### Dependency
 
@@ -33,6 +34,30 @@ Following size of compiled circuit and zkeys are available to download:
 | State leaf batch depth | 1 | Allows 5 user's votes to be processed per batch. | 
 | Message batch tree depth | 2 |  Allows 25 messages to be processed per batch. |
 
+## Medium size
+
+* [zkeys_7-7-3-3_glibc-211.tar.gz](https://maci-develop-fra.s3.eu-central-1.amazonaws.com/v1.1.1-aa4ba27/7-7-3-3/zkeys_7-7-3-3_glibc-211.tar.gz) (4.9 GB)
+* [ProcessMessages_7-7-3-3_test.0.zkey](https://maci-develop-fra.s3.eu-central-1.amazonaws.com/v1.1.1-aa4ba27/7-7-3-3/ProcessMessages_7-7-3-3_test.0.zkey) (2.2 GB)
+  * generated using `powersOfTau28_hez_final_22.ptau`
+* [TallyVotes_7-3-3_test.0.zkey](https://maci-develop-fra.s3.eu-central-1.amazonaws.com/v1.1.1-aa4ba27/7-7-3-3/TallyVotes_7-3-3_test.0.zkey) (884 MB)
+  * generated using `powersOfTau28_hez_final_22.ptau`
+
+### Message processing
+
+| Parameter | Value | Description |
+|-----------|-------| ----------- |
+| State tree depth | 7 | Allows 78,125 signups. | 
+| Message tree depth | 7 | Allows 78,125 votes or key-change messages. | 
+| Message batch tree depth | 3 |  Allows 125 messages to be processed per batch. |
+| Vote option tree depth | 3 | Allows 125 vote options. |
+
+### Vote tallying
+
+| Parameter | Value | Description |
+|-----------|-------| ----------- |
+| State tree depth | 7 | Allows 78,125 signups. | 
+| State leaf batch depth | 3 | Allows 125 user's votes to be processed per batch. | 
+| Message batch tree depth | 3 |  Allows 125 messages to be processed per batch. |
 
 
 ## contents of `*.tar.gz`
@@ -127,4 +152,23 @@ ce9a8c26 9f015c49 203376da 911e295c
 cbffbb79 9218b09b cfa2fe29 0806097a
 52f4839f 58ff692b 2f572309 980f218b
 c84bb980 a1346082 fb00a947 3c97d99e
+```
+
+### ProcessMessages_7-7-3-3_test.0.zkey
+
+```
+e688264b e1326553 b58492d4 7c2028bc
+cda175f9 b786c4eb 44453080 369ab861
+590816fe 257c1fe1 e079415b e4e1b626
+a0f752f8 413a81ba f481d335 187e0091
+```
+
+
+### TallyVotes_7-3-3_test.0.zkey
+
+```
+6869646d 1faf2aec d8c70c85 0021858f
+8c17db02 ede8be90 9a49924c 665c931f
+66673899 095159c8 2a236903 4774f42b
+225e270f b446f8ec 33545826 3e9444b9
 ```
