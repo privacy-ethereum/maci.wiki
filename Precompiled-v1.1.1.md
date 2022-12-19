@@ -1,7 +1,7 @@
 
 
 Following size of compiled circuit and zkeys are available to download:
-* [Prod](#prod-size) (`10-2-1-2`)
+* [Prod](#prod-size) (`7-9-3-4`)
 * [Micro](#micro-size) (`10-2-1-2`)
 * [Small](#small-size) (`4-6-3-4`)
 * [Medium](#medium-size) (`7-7-3-3`)
