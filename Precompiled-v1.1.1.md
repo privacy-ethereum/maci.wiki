@@ -1,14 +1,41 @@
 
 
 Following size of compiled circuit and zkeys are available to download:
-* [Small](#small-size) (`10-2-1-2`)
+* [Prod](#prod-size) (`10-2-1-2`)
+* [Micro](#micro-size) (`10-2-1-2`)
+* [Small](#small-size) (`4-6-3-4`)
 * [Medium](#medium-size) (`7-7-3-3`)
 
 ### Dependency
 
 * glibc 2.11 (Default of Ubuntu 20.04 LTS)
 
-## Small size
+## Prod Size
+
+* [zkeys-7-9-3-4.tar.gz](https://maci-develop-fra.s3.eu-central-1.amazonaws.com/v1.1.1-aa4ba27/7-9-3-4/zkeys_7-9-3-4_glibc-211.tar.gz) (2.8 GB)
+* [ProcessMessages_7-9-3-4_test.0.zkey](https://maci-develop-fra.s3.eu-central-1.amazonaws.com/v1.1.1-aa4ba27/7-9-3-4/ProcessMessages_7-9-3-4_test.0.zkey) (3.8 GB)
+  * generated using `powersOfTau28_hez_final_22.ptau`
+* [TallyVotes_7-3-4_test.0.zkey](https://maci-develop-fra.s3.eu-central-1.amazonaws.com/v1.1.1-aa4ba27/7-9-3-4/TallyVotes_7-3-4_test.0.zkey) (8.5 GB)
+  * generated using `powersOfTau28_hez_final_23.ptau`
+
+### Message processing
+
+| Parameter | Value | Description |
+|-----------|-------| ----------- |
+| State tree depth | 7 | Allows 78,125 signups. | 
+| Message tree depth | 9 | Allows 1,953,125 votes or key-change messages. | 
+| Message batch tree depth | 3 |  Allows 125 messages to be processed per batch. |
+| Vote option tree depth | 4 | Allows 625 vote options. |
+
+### Vote tallying
+
+| Parameter | Value | Description |
+|-----------|-------| ----------- |
+| State tree depth | 7 | Allows 78,125 signups. | 
+| State leaf batch depth | 3 | Allows 125 user's votes to be processed per batch. | 
+| Message batch tree depth | 4 |  Allows 625 messages to be processed per batch. |
+
+## Micro size
 
 * [zkeys_10-2-1-2_glibc-211.tar.gz](https://maci-develop-fra.s3.eu-central-1.amazonaws.com/v1.1.1-aa4ba27/10-2-1-2/zkeys_10-2-1-2_glibc-211.tar.gz) (403 MB)
 * [ProcessMessages_10-2-1-2_test.0.zkey](https://maci-develop-fra.s3.eu-central-1.amazonaws.com/v1.1.1-aa4ba27/10-2-1-2/ProcessMessages_10-2-1-2_test.0.zkey) (190 MB)
@@ -33,6 +60,34 @@ Following size of compiled circuit and zkeys are available to download:
 | State tree depth | 10 | Allows 9,765,625 signups. | 
 | State leaf batch depth | 1 | Allows 5 user's votes to be processed per batch. | 
 | Message batch tree depth | 2 |  Allows 25 messages to be processed per batch. |
+
+## Small size
+
+* [zkeys_4-6-3-4_glibc-211.tar.gz](https://maci-develop-fra.s3.eu-central-1.amazonaws.com/v1.1.1-aa4ba27/4-6-3-4/zkeys_4-6-3-4_glibc-211.tar.gz) (2.6 GB)
+* [ProcessMessages_4-6-3-4_test.0.zkey](https://maci-develop-fra.s3.eu-central-1.amazonaws.com/v1.1.1-aa4ba27/4-6-3-4/ProcessMessages_4-6-3-4_test.0.zkey) (2.9 GB)
+  * generated using `powersOfTau28_hez_final_22.ptau`
+* [TallyVotes_4-3-4_test.0.zkey](https://maci-develop-fra.s3.eu-central-1.amazonaws.com/v1.1.1-aa4ba27/4-6-3-4/TallyVotes_4-3-4_test.0.zkey) (8.5 GB)
+  * generated using `powersOfTau28_hez_final_23.ptau`
+
+
+
+### Message processing
+
+| Parameter | Value | Description |
+|-----------|-------| ----------- |
+| State tree depth | 4 | Allows 625 signups. | 
+| Message tree depth | 6 | Allows 15,625 votes or key-change messages. | 
+| Message batch tree depth | 3 |  Allows 125 messages to be processed per batch. |
+| Vote option tree depth | 4 | Allows 625 vote options. |
+
+### Vote tallying
+
+| Parameter | Value | Description |
+|-----------|-------| ----------- |
+| State tree depth | 4 | Allows 9,765,625 signups. | 
+| State leaf batch depth | 3 | Allows 125 user's votes to be processed per batch. | 
+| Message batch tree depth | 4 |  Allows 625 messages to be processed per batch. |
+
 
 ## Medium size
 
@@ -121,10 +176,51 @@ zkeys/TallyVotes_7-3-4_test
 
 ## Contribution Hash
 
+* [ProcessMessages_7-9-3-4_test.0.zkey](#ProcessMessages_7-9-3-4_test0zkey)
+* [TallyVotes_7-3-3_test.0.zkey](#TallyVotes_7-3-4_test0zkey)
 * [ProcessMessages_10-2-1-2_test.0.zkey](#ProcessMessages_10-2-1-2_test0zkey)
 * [TallyVotes_7-3-3_test.0.zkey](#TallyVotes_7-3-3_test0zkey)
 * [SubsidyPerBatch_10-1-2_test.0.zkey](#SubsidyPerBatch_10-1-2_test0zkey)
+* [ProcessMessages_7-7-3-3_test.0.zkey](#ProcessMessages_7-7-3-3_test0zkey)
+* [TallyVotes_7-3-3_test.0.zkey](#TallyVotes_7-3-3_test0zkey)
 
+### ProcessMessages_4-6-3-4_test.0.zkey
+
+```
+2d29ddba 11e5292e b20f681d 3ade88cd
+5c93852b 52f400b0 779e9413 03a49e35
+55b27b66 db5fec74 c8e01b0a c407b08f
+325cfc06 cb1ac909 38b2e5ff 22b34333
+```
+
+
+### TallyVotes_4-3-4_test.0.zkey
+
+```
+d2d88532 c2e1e7bd 3c7be3fb f85da2e2
+897d11d3 d1231639 25f557e4 e5dda0fd
+454eb84a 04bf7d6d 525895fd 8168b14b
+f3a8a155 cd338e2c 5f364836 bfd7913d
+```
+
+### ProcessMessages_7-9-3-4_test.0.zkey
+
+```
+75256709 6e8a034e a067ea67 16192fb2
+57bd982a e202b12f 4a1381ac 362ca197
+07ca0d33 c1ca2438 2c283eca 463c3c4d
+b1094e74 b8aaa9a3 9af75b22 0d9229e6
+```
+
+
+### TallyVotes_7-3-4_test.0.zkey
+
+```
+f44cf32e 1709e2c4 c8dbe8dc 5b6de4be
+30b9a60c 0ddefacc af33a1d0 f54f57a2
+6eed2430 87d00e29 5bf068fd 9d89c323
+9b6ced66 c970a87d 745d35e4 5f47d7f9
+```
 
 ### ProcessMessages_10-2-1-2_test.0.zkey
 
