@@ -176,6 +176,8 @@ zkeys/TallyVotes_7-3-4_test
 
 ## Contribution Hash
 
+* [ProcessMessages_4-6-3-4_test.0.zkey](#ProcessMessages_4-6-3-4_test0zkey)
+* [TallyVotes_4-3-4_test.0.zkey](#TallyVotes_4-3-4_test0zkey)
 * [ProcessMessages_7-9-3-4_test.0.zkey](#ProcessMessages_7-9-3-4_test0zkey)
 * [TallyVotes_7-3-3_test.0.zkey](#TallyVotes_7-3-4_test0zkey)
 * [ProcessMessages_10-2-1-2_test.0.zkey](#ProcessMessages_10-2-1-2_test0zkey)
