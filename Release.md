@@ -44,7 +44,7 @@ After the pull request has been merged:
 9. Add a tag:
 
 ```
-git tag --sign v1.2.3
+git tag --sign v1.2.3 --message v1.2.3
 ```
 
 10. Publish tag:
