@@ -5,6 +5,7 @@ Following size of compiled circuit and zkeys are available to download:
 * [Micro](#micro-size) (`10-2-1-2`)
 * [Small](#small-size) (`4-6-3-4`)
 * [Medium](#medium-size) (`7-7-3-3`)
+* [6-8-3-3](#6-8-3-3)
 
 ### Dependency
 
@@ -114,6 +115,31 @@ Following size of compiled circuit and zkeys are available to download:
 | State leaf batch depth | 3 | Allows 125 user's votes to be processed per batch. | 
 | Message batch tree depth | 3 |  Allows 125 messages to be processed per batch. |
 
+
+## 6-8-3-3
+
+* [zkeys_6-8-3-3_glibc-211.tar.gz](https://maci-develop-fra.s3.eu-central-1.amazonaws.com/v1.1.1-aa4ba27/6-8-3-3/zkeys_6-8-3-3_glibc-211.tar.gz) (1.1 GB)
+* [ProcessMessages_6-8-3-3_test.0.zkey](https://maci-develop-fra.s3.eu-central-1.amazonaws.com/v1.1.1-aa4ba27/6-8-3-3/ProcessMessages_6-8-3-3_test.0.zkey) (3.4 GB)
+  * generated using `powersOfTau28_hez_final_22.ptau`
+* [TallyVotes_6-3-3_test.0.zkey](https://maci-develop-fra.s3.eu-central-1.amazonaws.com/v1.1.1-aa4ba27/6-8-3-3/TallyVotes_6-3-3_test.0.zkey) (1.8 MB)
+  * generated using `powersOfTau28_hez_final_22.ptau`
+
+### Message processing
+
+| Parameter | Value | Description |
+|-----------|-------| ----------- |
+| State tree depth | 6 | Allows 15,625 signups. | 
+| Message tree depth | 8 | Allows 390,625 votes or key-change messages. | 
+| Message batch tree depth | 3 |  Allows 125 messages to be processed per batch. |
+| Vote option tree depth | 3 | Allows 125 vote options. |
+
+### Vote tallying
+
+| Parameter | Value | Description |
+|-----------|-------| ----------- |
+| State tree depth | 7 | Allows 15,625 signups. | 
+| State leaf batch depth | 3 | Allows 125 user's votes to be processed per batch. | 
+| Message batch tree depth | 3 |  Allows 125 messages to be processed per batch. |
 
 ## contents of `*.tar.gz`
 
